@@ -21,3 +21,16 @@ Activa el entorno virtual, instala las dependencias y ejecuta:
 ```bash
 python -m pip install -r requirements.txt
 streamlit run app.py
+```
+
+## Aplicación desplegada
+
+[Ver el explorador de anuncios de vehículos](https://proyecto7-nekt.onrender.com)
+
+## Tecnologías utilizadas
+
+- Python 3: lenguaje de programación.
+- pandas: lectura y manejo de los datos del archivo CSV.
+- Streamlit: creación de la aplicación web interactiva.
+- Plotly Express: generación de las gráficas.
+- pathlib: gestión de la ruta del archivo de datos.
